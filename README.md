@@ -27,6 +27,12 @@ https://www.geeksforgeeks.org/computer-networks/what-is-a-network-address/
 https://en.wikipedia.org/wiki/Subnet
 - **Article on subnet mask**  
 https://www.portnox.com/cybersecurity-101/networking/what-is-a-subnet-mask/
+- **Article on TCP/IP Model**  
+https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/
+- **Game to learn about subnets ranges**  
+https://subnetipv4.com/
 
 ### AI Usage
 AI tools were used as learning and productivity aids for :
+- Understanding why we use subnetting
+- Explaining how to calculate subnets ranges
