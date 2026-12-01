@@ -31,8 +31,11 @@ https://www.portnox.com/cybersecurity-101/networking/what-is-a-subnet-mask/
 https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/
 - **Game to learn about subnets ranges**  
 https://subnetipv4.com/
+- **IP Subnet Calculator**  
+https://www.calculator.net/ip-subnet-calculator.html
 
 ### AI Usage
 AI tools were used as learning and productivity aids for :
 - Understanding why we use subnetting
 - Explaining how to calculate subnets ranges
+- Asking questions on certain concepts like switches or gateways

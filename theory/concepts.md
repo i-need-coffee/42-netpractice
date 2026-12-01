@@ -140,3 +140,74 @@ In a standard IPv4 subnet, one address is reserved as the network address and on
 `128 - 2 = 126 usable host addresses`
 
 So a `/25` has **128 total addresses** and **126 normally usable host addresses**.
+
+# Switch
+
+A switch is a physical device inside a LAN that connects multiple devices and allows simlultaneous communication.
+
+It manages traffic, forwarding data to intended recipient and can be connected to a router.
+
+Most home routers have several Ethernet ports that act as a small built-in switch, and Wi‑Fi connects devices too.
+
+You’d add a separate switch if you need more wired Ethernet ports or want to connect many wired devices on the same local network.
+
+*switch* = connects devices within a network  
+*router* = connects networks
+
+# Router
+
+A router is a physical networking device that sits between the LAN and the external network (for eg. the internet).
+
+It operates between the LAN and the WAN (Wide Area Network), connecting the LAN to the WAN.
+
+Routers can have multiple IP addresses for different networks and it uses routing tables to determine the best path for data to travel and forwards data packets between the multiple networks.
+
+For example, a mobile phone wants to connect to the internet, it will send a request to the router and the router then connects it to the internet.
+
+# Gateway
+
+A gateway and a router is often the same device, though functions differently.
+
+The gateway serves as a gate between 2 networks, allowing them to communicate.
+
+It has a single IP address (the router IP adddress) that serves as the entry and exit point for the network.
+
+A router directs data between networks. A gateway connects one network or system to another, sometimes translating between different protocols or formats.
+
+In a typical home network, your router is also the default gateway: devices send internet-bound traffic to it, and it forwards that traffic to your internet provider. So the terms describe different roles, but one device can do both.
+
+## Default gateway
+
+A default gateway is the device a computer sends traffic to when it doesn’t have a more specific route for the destination.
+
+At home, it’s usually your router’s local address—for example, 192.168.1.1—and the router forwards that traffic toward the internet or another network.
+
+# Routes
+
+A route is an instruction that tells a router where to send network traffic to reach a destination.
+
+For example, your router might have:
+
+- **A route for devices on your home network**: keep that traffic local.
+- **A default route for other destinations**: send that traffic toward your internet provider.
+
+A route tells a device where to forward a packet when the destination isn’t directly reachable on its own subnet. It has two parts:
+
+- **Destination**: the target network, written as an address and mask (for example, 192.168.2.0/24). default or 0.0.0.0/0 means “use this route for any destination without a more specific route.”
+- **Next hop**: the IP address of the next router to send the packet to.
+
+For example, if a client needs to reach a different subnet, its route usually points to the router interface on the client’s own subnet. That next-hop address must be reachable directly from the client.
+
+# OSI Layers
+
+The **OSI model** is a seven-layer framework for describing how network communication works. From lowest to highest:
+
+1. **Physical** — Signals and hardware: cables, radio waves, connectors.
+2. **Data Link** — Communication on the local link; uses MAC addresses. Ethernet and Wi-Fi operate here.
+3. **Network** — Moves packets between networks using IP addresses and routing.
+4. **Transport** — End-to-end delivery between applications; TCP and UDP.
+5. **Session** — Starts, manages, and ends communication sessions.
+6. **Presentation** — Data formats, encoding, compression, and encryption.
+7. **Application** — Network services used by applications, such as HTTP, DNS, and email protocols.
+
+A useful shortcut: **switches mostly operate at Layer 2; routers at Layer 3.** The model is a way to organize concepts—real network protocols don’t always fit neatly into just one layer.
